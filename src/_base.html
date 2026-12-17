@@ -24,6 +24,12 @@
     {% for css in extra_css | default([]) %}
     <link rel="stylesheet" href="{{ css }}">
     {% endfor %}
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJJSLW7H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
 </head>
 
 <body {% block body_attrs %}{% endblock %}>
