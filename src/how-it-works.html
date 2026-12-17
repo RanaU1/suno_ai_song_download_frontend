@@ -1,141 +1,185 @@
 {% extends "_base.html" %}
-{% set title = "How it works " %}
-{% set description = "Download a Suno song in four steps: copy the share link, paste it, choose MP3, M4A or WAV and
-press download." %}
+{% set title = "How it works" %}
+{% set description = "Turn your idea into a style, lyrics and a prompt, or download your own public Suno song." %}
 
 {% block content %}
 
 <section class="page-hero">
     <div class="container">
-        <span class="page-kicker"><i class="bi bi-lightning-charge-fill"></i> How it works</span>
-        <h1>Download a Suno song in <em>four steps</em></h1>
-        <p class="lead">No account, no installation. Works in any modern browser on phone or computer.</p>
-
+        <h1>How it works</h1>
+        <p class="lead">A small test project shared with friends. Make a new song from your idea, or save a Suno song
+            that you have the right to download.</p>
     </div>
 </section>
-<section class="workspace-section pt-0 ">
+
+<section class="workspace-section pt-0">
+    <div class="container">
+        <h2 class="text-center mb-3">Part 1: Make a new song</h2>
+        <div class="row g-3 justify-content-center">
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3>Write your idea</h3>
+                    <p>Type what you want in English, Hindi, Bengali or another language.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3>Get the words</h3>
+                    <p>Press <strong>Get lyrics and style</strong> for a title, style, lyrics and detailed prompt.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3>Copy and use</h3>
+                    <p>Copy them into another song generator that you like.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card">
+                    <div class="step-num">4</div>
+                    <h3>Or create it here</h3>
+                    <p>Press <strong>Create song</strong>, then listen and save it from the player menu.</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-3 mb-0">Example: “A soft Bengali song about rain and old friends”. Read the lyrics
+            before you use them.</p>
+    </div>
+</section>
+
+<section class="workspace-section pt-0" aria-labelledby="rules">
+    <div class="container">
+        <h2 class="text-center mb-3">Part 2: Download Your Public Suno song</h2>
+        <div class="row justify-content-center">
+            <div class="col-xl-9">
+                <div class="workspace-card prose" style="border: 2px solid #f59e0b;">
+                    <h3 id="rules"><i class="bi bi-shield-exclamation"></i> Before you download</h3>
+                    <p>Use this tool only if <strong>all of these are true</strong>:</p>
+                    <ul>
+                        <li><strong>The song is yours.</strong> You own it.</li>
+                        <li><strong>You have the right to download it.</strong> Lyrics, voice and samples you added are
+                            yours or allowed.</li>
+                        <li><strong>You have permission from Suno</strong> to download it this way.</li>
+                        <li><strong>The song is public</strong>, so its share link opens.</li>
+                    </ul>
+                    <p class="mb-0">If Suno gives you its own download button for the song, use that first.
+                        We try to help, but <strong>we cannot guarantee</strong> that a download will work.
+                        This project is independent and not affiliated with Suno.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="workspace-section pt-0">
     <div class="container">
         <div class="row g-3 justify-content-center">
             <div class="col-sm-6 col-lg-3">
                 <div class="step-card">
                     <div class="step-num">1</div>
-                    <h3>Copy the link</h3>
-                    <p>Open the song on Suno, press <strong>Share</strong> and copy the link. The song must be public.
-                    </p>
+                    <h3>Copy your link</h3>
+                    <p>Open your public song on Suno, press <strong>Share</strong> and copy the link.</p>
                 </div>
             </div>
             <div class="col-sm-6 col-lg-3">
                 <div class="step-card">
                     <div class="step-num">2</div>
                     <h3>Paste it</h3>
-                    <p>Paste the link into the box on the home page. On a phone, use the <strong>Paste</strong> button.
-                    </p>
+                    <p>Paste it into the box on the home page. On a phone, use the <strong>Paste</strong> button.</p>
                 </div>
             </div>
             <div class="col-sm-6 col-lg-3">
                 <div class="step-card">
                     <div class="step-num">3</div>
                     <h3>Pick a format</h3>
-                    <p>Choose <strong>MP3</strong>, <strong>M4A</strong> or <strong>WAV</strong>. Not sure? M4A is a
-                        good default.</p>
+                    <p>Choose <strong>MP3</strong>, <strong>M4A</strong> or <strong>WAV</strong>. M4A is a good default.
+                    </p>
                 </div>
             </div>
             <div class="col-sm-6 col-lg-3">
                 <div class="step-card">
                     <div class="step-num">4</div>
                     <h3>Press Download</h3>
-                    <p>Wait a few seconds, listen to the preview, then press <strong>Save Full Song</strong>.</p>
+                    <p>If it works, listen to the preview, then press <strong>Save Full Song</strong>.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<section class="workspace-section pt-0 ">
+
+<section class="workspace-section pt-0">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-xl-9">
                 <div class="workspace-card">
-                    <div class="section-heading">
-                        <div class="section-icon gradient-pink"><i class="bi bi-file-earmark-music-fill"></i></div>
-                        <div>
-                            <h2>Which format is right for me?</h2>
-                            <p>Sizes are rough figures for a typical song.</p>
-                        </div>
-                    </div>
+                    <h2>Which format is right for me?</h2>
+                    <p>Sizes are rough figures.</p>
                     <div class="table-responsive">
                         <table class="table compare-table">
                             <thead>
                                 <tr>
                                     <th>Format</th>
                                     <th>Best for</th>
-                                    <th>Size</th>
+                                    <th>Size per minute</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
                                     <td><strong>MP3</strong></td>
-                                    <td>Maximum compatibility: cars, old players, any app</td>
-                                    <td>about 2.4 MB per minute at 320 kbps</td>
+                                    <td>Cars, old players, any app</td>
+                                    <td>about 2.4 MB at 320 kbps</td>
                                 </tr>
                                 <tr>
                                     <td><strong>M4A</strong></td>
-                                    <td>Phones and everyday listening, small files</td>
-                                    <td>about the same as MP3 or smaller</td>
+                                    <td>Phones and everyday listening</td>
+                                    <td>about the same or smaller</td>
                                 </tr>
                                 <tr>
                                     <td><strong>WAV</strong></td>
-                                    <td>Editing in a music or video program</td>
-                                    <td>about 10 MB per minute</td>
+                                    <td>Editing music or video</td>
+                                    <td>about 10 MB</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
-                    <div class="callout mt-4 mb-0">
-                        <i class="bi bi-info-circle-fill"></i>
-                        <p>WAV is uncompressed, but it is made from the same source audio. It is larger, not better.</p>
-                    </div>
+                    <p class="mb-0">WAV is made from the same source audio. It is larger, not better.</p>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="workspace-section pt-0 ">
-    <div class="container">
-        <div class="row justify-content-center g-4">
-            <div class="col-xl-9">
-                <div class="row g-3">
+
+                <div class="row g-3 mt-1">
                     <div class="col-md-6">
                         <div class="info-card">
-                            <div class="section-icon gradient-purple"><i class="bi bi-music-note-list"></i></div>
-                            <h3>Track and vocals</h3>
-                            <p>After a song loads, split it into an instrumental and a vocals-only file. It uses audio
-                                signal processing, so treat the result as a quick approximation.</p>
+                            <h3><i class="bi bi-music-note-list"></i> Track and vocals</h3>
+                            <p>Split a loaded song into instrumental and vocals. The result is a quick approximation.
+                            </p>
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="info-card">
-                            <div class="section-icon gradient-orange"><i class="bi bi-scissors"></i></div>
-                            <h3>Preview sample</h3>
-                            <p>Cut a short clip with a fade-out: auto, 30 seconds, 1 minute, 2 minutes or half of the
-                                song.</p>
+                            <h3><i class="bi bi-scissors"></i> Preview sample</h3>
+                            <p>Cut a short clip with a fade-out: auto, 30 seconds, 1 minute or 2 minutes.</p>
                         </div>
                     </div>
                 </div>
+
                 <div class="callout callout-warn mt-4">
                     <i class="bi bi-clock-history"></i>
-                    <p><strong>Save your files right away.</strong> Everything created for you is deleted from the
-                        server automatically after a few minutes.</p>
+                    <p><strong>Save your files right away.</strong> They are deleted from the server after a few
+                        minutes.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<section class="workspace-section pt-0 ">
+
+<section class="workspace-section pt-0">
     <div class="container">
         <div class="cta-banner">
             <h2>Ready to try it?</h2>
-            <p>Paste a public Suno link and your song is ready in a few seconds.</p>
-            <a class="btn-cta" href="/#download"><i class="bi bi-cloud-arrow-down-fill"></i> Open the downloader</a>
+            <p>Write a song idea, or paste the public link of your own song.</p>
+            <a class="btn-cta" href="/#download">Go to the home page</a>
         </div>
     </div>
 </section>
