@@ -1426,3 +1426,4 @@ button {
     text-align: center;
     color: var(--muted);
 }
+.gradient-green { background: linear-gradient(135deg, #22c55e, #15803d); color: #fff; }

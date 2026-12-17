@@ -346,8 +346,60 @@ function updateMainButton() {
 box.addEventListener('input', updateMainButton);
 document.addEventListener('click', () => setTimeout(updateMainButton, 200));
 
-const ideas = ['A rainy evening in Kolkata, soft acoustic',
-    'An upbeat birthday song for my best friend', 'https://suno.com/s/...'];
+
+const ideas = [
+    'A rainy evening in Kolkata, soft acoustic',
+    'An upbeat birthday song for my best friend',
+    'https://suno.com/s/...',
+    'A lo-fi beat for late night study',
+    'A love song for our first anniversary',
+    'A Durga Puja song full of dhak beats',
+    'A sad song about leaving school friends',
+    'A lullaby for my baby sister',
+    'A thank you song for my mother',
+    'A road trip anthem with loud guitars',
+    'A Bengali folk song about the river',
+    'A romantic Hindi song with soft piano',
+    'A gym workout track with heavy bass',
+    'A wedding entry song with shehnai',
+    'A funny song about Monday mornings',
+    'A calm meditation tune with flute',
+    'A rap about chasing big dreams',
+    'A farewell song for our teacher',
+    'A Diwali party song with dance beats',
+    'A nostalgic song about childhood summers',
+    'A proposal song under the stars',
+    'A cricket team victory anthem',
+    'A jazz tune for a coffee shop',
+    'A song about missing home',
+    'A cheerful jingle for my sweet shop',
+    'A YouTube intro with bright synths',
+    'A kids song to learn the alphabet',
+    'A dreamy song about walking in the clouds',
+    'An Eid song filled with joy',
+    'A Christmas carol with warm bells',
+    'A New Year countdown party song',
+    'A breakup song that ends with hope',
+    'A friendship song for Friendship Day',
+    'A Rabindra Sangeet inspired soft melody',
+    'A monsoon romance with tabla and flute',
+    'A song about my pet dog',
+    'A motivational song before exams',
+    'An 80s retro disco night',
+    'A rock song about never giving up',
+    'A peaceful sunrise song in the mountains',
+    'A tram ride through old Kolkata',
+    'A song for dad on Fathers Day',
+    'A spooky Halloween tune',
+    'A beach party song with summer vibes',
+    'A devotional bhajan with harmonium',
+    'A ghazal about an old love letter',
+    'An epic game soundtrack for a final battle',
+    'A K-pop style song about confidence',
+    'A college reunion song full of memories',
+    'A slow song for a sleepless night'
+];
+
 let i = 0;
 box.placeholder = ideas[0];
 setInterval(() => box.placeholder = ideas[++i % ideas.length], 3000);
