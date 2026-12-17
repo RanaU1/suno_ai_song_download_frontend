@@ -14,9 +14,13 @@
                 <div class="workspace-card">
 
                     <div class="section-heading">
-                        <div class="section-icon gradient-pink">
+                        <!-- <div class="section-icon gradient-pink">
                             <i class="bi bi-cloud-arrow-down-fill"></i>
-                        </div>
+                        </div> -->
+                        <button type="button" class="btn p-0 border-0 flex-shrink-0" style="cursor: zoom-in;"
+                            data-bs-toggle="modal" data-bs-target="#logoPreview" aria-label="Preview logo">
+                            <img src="/static/image/navbar-logo.svg" alt="" width="56" height="56">
+                        </button>
                         <div>
                             <h2>Download Any Suno Ai Songs</h2>
                             <p>Paste a Public Suno song URL and select your output format.</p>
@@ -390,5 +394,23 @@
             </div>
         </div>
 </section>
+
+
+
+<!-- Logo preview -->
+<div class="modal fade" id="logoPreview" tabindex="-1" aria-label="Logo preview" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-0">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center pt-0">
+                <img src="/static/image/navbar-logo.svg" alt="Site logo" class="img-fluid w-100">
+            </div>
+        </div>
+    </div>
+</div>
+
+
 
 {% endblock %}
