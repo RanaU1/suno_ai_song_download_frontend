@@ -333,3 +333,49 @@ function fillSunoExample(url) {
         block: "center",
     });
 }
+
+const box = document.getElementById('sunoUrl');
+const note = document.getElementById('magicNote');
+const isSunoLink = v => /^https?:\/\/(www\.)?suno\.(com|ai)\/\S+$/i.test(v);
+
+function updateMainButton() {
+    const button = document.getElementById('btnDownload');
+    if (button.disabled) return;   // don't overwrite the spinner
+    button.textContent = isSunoLink(box.value.trim()) ? 'Download song' : 'Create song';
+}
+box.addEventListener('input', updateMainButton);
+document.addEventListener('click', () => setTimeout(updateMainButton, 200));
+
+const ideas = ['A rainy evening in Kolkata, soft acoustic',
+    'An upbeat birthday song for my best friend', 'https://suno.com/s/...'];
+let i = 0;
+box.placeholder = ideas[0];
+setInterval(() => box.placeholder = ideas[++i % ideas.length], 3000);
+
+async function handleMainAction() {
+    const value = box.value.trim();
+    const button = document.getElementById('btnDownload');
+    if (button.disabled) return;
+    if (!value) { note.textContent = 'Write a song idea or paste a link.'; return; }
+    note.textContent = '';
+
+    if (isSunoLink(value)) {
+        await startDownload();
+        return updateMainButton();
+    }
+
+    button.disabled = true;
+    note.textContent = 'Creating your song…';
+    try {
+        const data = await postJson('/api/generate', { prompt: value, format: selectedFormat }, 180000);
+        const player = document.getElementById('newSong');
+        player.src = `${API_BASE_URL}${data.download_url}`;
+        player.hidden = false;
+        note.textContent = 'Your song is ready.';
+    } catch (err) {
+        note.textContent = err.message;
+    } finally {
+        button.disabled = false;
+        updateMainButton();
+    }
+}

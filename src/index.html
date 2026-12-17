@@ -13,57 +13,34 @@
 
                 <div class="workspace-card">
 
-                    <div class="section-heading">
-                        <!-- <div class="section-icon gradient-pink">
-                            <i class="bi bi-cloud-arrow-down-fill"></i>
-                        </div> -->
-                        <button type="button" class="btn p-0 border-0 flex-shrink-0" style="cursor: zoom-in;"
-                            data-bs-toggle="modal" data-bs-target="#logoPreview" aria-label="Preview logo">
-                            <img src="/static/image/navbar-logo.svg" alt="" width="56" height="56">
-                        </button>
-                        <div>
-                            <h2>Download Any Suno Ai Songs</h2>
-                            <p>Paste a Public Suno song URL and select your output format.</p>
-                        </div>
+
+
+
+
+                    <div class="hero-head">
+                        <img src="/static/image/navbar-logo.svg" alt="" width="64" height="64">
+                        <h1>Write your song idea.<br>Hear it come alive.</h1>
+                        <p>Describe a new song, add your lyrics, or paste a <b>Public Suno Song Link</b> to download it.</p>
                     </div>
 
-                    <!-- Format selector: IDs intentionally preserved for existing JS -->
-                    <div class="format-selector py-3" role="group" aria-label="Audio format">
-
-                        <button class="format-tab active" id="tabM4a" onclick="setFormat('m4a')">
-                            <i class="bi bi-file-earmark-music"></i>
-                            <span>M4A</span>
-                            <small>Original stream</small>
-                        </button>
-
-                        <button class="format-tab" id="tabMp3" onclick="setFormat('mp3')">
-                            <i class="bi bi-file-earmark-play"></i>
-                            <span>MP3</span>
-                            <small>320 kbps</small>
-                        </button>
-
-                        <button class="format-tab" id="tabWav" onclick="setFormat('wav')">
-                            <i class="bi bi-soundwave"></i>
-                            <span>WAV</span>
-                            <small>Lossless PCM</small>
-                        </button>
-
-                    </div>
-
-
-                    <div class="input-group input-group-modern">
-                        <span class="input-group-text"><i class="bi bi-globe2"></i></span>
-                        <input type="text" id="sunoUrl" placeholder="https://suno.com/song/..." autocomplete="off"
-                            aria-label="Suno song URL">
-                        <button class="paste-btn" onclick="pasteFromClipboard()">
+                    <div class="magic-box">
+                        <textarea id="sunoUrl" rows="3" aria-label="Song idea or Suno link"></textarea>
+                        <button type="button" class="paste-btn" onclick="pasteFromClipboard()">
                             <i class="bi bi-clipboard"></i> Paste
                         </button>
                     </div>
 
-                    <button class="btn-download" id="btnDownload" onclick="startDownload()">
-                        <span><i class="bi bi-headphones"></i> Download Song</span>
-                        <i class="bi bi-arrow-right-short"></i>
-                    </button>
+                    <!-- your format-selector div goes here -->
+
+                    <button type="button" class="btn-download" id="btnDownload" onclick="handleMainAction()">Create
+                        song</button>
+                    <p class="magic-note" id="magicNote" aria-live="polite"></p>
+                    <audio id="newSong" class="audio-player" controls hidden></audio>
+
+
+
+
+
 
                     <!-- Supported URL Examples -->
                     <div class="url-reference mt-3">
